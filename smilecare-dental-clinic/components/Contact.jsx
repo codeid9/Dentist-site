@@ -107,9 +107,18 @@ export default function Contact() {
 
             <div className="mt-10 rounded-2xl border border-white/10 bg-white/5 p-5">
               <h4 className="font-bold">Find Our Clinic</h4>
-              <div className="mt-4 flex h-36 items-center justify-center rounded-xl bg-white/10 text-sm text-blue-100">
-                <MapPin size={18} className="mr-2" />
-                Map Location Placeholder
+
+              <div className="mt-4 overflow-hidden rounded-xl">
+                <iframe
+                  title="Demo Clinic Location"
+                  src="https://maps.google.com/maps?q=New%20York%20City%2C%20USA&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="280"
+                  style={{ border: 0 }}
+                  loading="lazy"
+                  allowFullScreen
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
               </div>
             </div>
           </div>

@@ -62,7 +62,7 @@ export default function Hero() {
 
           <div className="relative overflow-hidden rounded-[32px] border-8 border-white shadow-2xl">
             <Image
-              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09"
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85"
               alt="Modern dental clinic treatment room"
               width={700}
               height={650}

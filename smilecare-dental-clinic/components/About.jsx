@@ -25,7 +25,7 @@ export default function About() {
         <div className="relative mx-auto grid w-full max-w-xl grid-cols-2 gap-4">
           <div className="overflow-hidden rounded-3xl">
             <Image
-              src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99"
+              src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=900&q=85"
               alt="Dentist providing professional dental care"
               width={400}
               height={500}
@@ -35,7 +35,7 @@ export default function About() {
 
           <div className="mt-12 overflow-hidden rounded-3xl">
             <Image
-              src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe"
+              src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=85"
               alt="Modern dental clinic equipment"
               width={400}
               height={500}
