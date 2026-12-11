@@ -1,3 +1,9 @@
+const dentalImages = {
+  treatment: "https://images.unsplash.com/photo-1662837625421-5fd8ed6131a0?auto=format&fit=crop&w=1200&q=85",
+  clinic: "https://images.unsplash.com/photo-1642844771937-23accb161a3d?auto=format&fit=crop&w=1200&q=85",
+  cleaning: "https://images.unsplash.com/photo-1663755489920-5e09f66d011a?auto=format&fit=crop&w=1200&q=85",
+};
+
 export const brand = {
   name: "IVORY",
   fullName: "Ivory Dental Boutique",
@@ -20,8 +26,8 @@ export const hero = {
   accent: "you.",
   description: "Thoughtful smile design. Exceptional artistry. Dentistry that sees the beauty in you.",
   cta: "Design My Smile",
-  image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99",
-  imageAlt: "Modern cosmetic dental treatment",
+  image: dentalImages.treatment,
+  imageAlt: "Dentist examining a patient in a dental clinic",
   badge: "COSMETIC DENTISTRY • SMILE DESIGN •",
 };
 
@@ -32,9 +38,9 @@ export const about = {
   quote: "Your smile is personal. The way we care for it should be too.",
   description:
     "At Ivory, we believe cosmetic dentistry is more than changing the way teeth look. It is about understanding your individuality and creating a smile that feels naturally yours.",
-  image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
-  imageAlt: "Elegant and modern dental studio interior",
-  secondaryImage: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe",
+  image: dentalImages.clinic,
+  imageAlt: "Modern dental clinic treatment room",
+  secondaryImage: dentalImages.cleaning,
   secondaryImageAlt: "Dental professional providing patient care",
 };
 
@@ -43,37 +49,37 @@ export const services = [
     number: "01",
     title: "Porcelain Veneers",
     description: "Artfully crafted details for a naturally beautiful smile.",
-    image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99",
+    image: dentalImages.treatment,
   },
   {
     number: "02",
     title: "Teeth Whitening",
     description: "A brighter smile with professional whitening treatments.",
-    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe",
+    image: dentalImages.cleaning,
   },
   {
     number: "03",
     title: "Smile Design",
     description: "A personalised approach to your ideal smile.",
-    image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
+    image: dentalImages.clinic,
   },
   {
     number: "04",
     title: "Invisalign",
     description: "A discreet way to create a beautifully aligned smile.",
-    image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95",
+    image: dentalImages.treatment,
   },
   {
     number: "05",
     title: "Dental Bonding",
     description: "Subtle refinements for a more balanced appearance.",
-    image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99",
+    image: dentalImages.cleaning,
   },
   {
     number: "06",
     title: "Gum Contouring",
     description: "Refining your gum line for a harmonious smile.",
-    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe",
+    image: dentalImages.clinic,
   },
 ];
 
@@ -112,25 +118,25 @@ export const beforeAfter = {
       id: "case-01",
       label: "The Natural Refresh",
       treatment: "Smile Design",
-      before: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99",
-      after: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe",
-      alt: "Example smile transformation",
+      before: dentalImages.clinic,
+      after: dentalImages.treatment,
+      alt: "Illustrative dental treatment images, demo case only",
     },
     {
       id: "case-02",
       label: "The Bright Edit",
       treatment: "Teeth Whitening",
-      before: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe",
-      after: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95",
-      alt: "Example teeth whitening result",
+      before: dentalImages.treatment,
+      after: dentalImages.cleaning,
+      alt: "Illustrative dental care images, demo case only",
     },
     {
       id: "case-03",
       label: "The Refined Smile",
       treatment: "Porcelain Veneers",
-      before: "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
-      after: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99",
-      alt: "Example cosmetic dentistry result",
+      before: dentalImages.cleaning,
+      after: dentalImages.clinic,
+      alt: "Illustrative cosmetic dentistry images, demo case only",
     },
   ],
 };
@@ -141,7 +147,7 @@ export const doctors = [
     specialty: "COSMETIC DENTIST",
     qualification: "DDS, Cosmetic Dentistry",
     bio: "Combining an eye for detail with a thoughtful approach to natural-looking smile transformations.",
-    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2",
+    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=85",
     imageAlt: "Portrait of a female dental professional",
   },
   {
@@ -149,7 +155,7 @@ export const doctors = [
     specialty: "SMILE DESIGN SPECIALIST",
     qualification: "DDS, Aesthetic Dentistry",
     bio: "Passionate about personalised smile design and the balance between aesthetics and function.",
-    image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d",
+    image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=85",
     imageAlt: "Portrait of a male dental professional",
   },
   {
@@ -157,7 +163,7 @@ export const doctors = [
     specialty: "RESTORATIVE DENTIST",
     qualification: "DDS, Restorative Dentistry",
     bio: "Focused on thoughtful restorative care that helps every patient feel confident.",
-    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f",
+    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=900&q=85",
     imageAlt: "Portrait of a female dental professional",
   },
 ];
